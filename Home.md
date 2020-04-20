@@ -15,3 +15,13 @@
 ## Tools
 
 ### [Apktool](https://ibotpeaches.github.io/Apktool/)
+
+## Android devices
+
+### Root
+
+```sh
+adb kill-server # if needed.
+adb root
+adb remount
+```
