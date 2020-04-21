@@ -4,7 +4,7 @@
 
 ### install
 
-* NDK
+* [NDK](https://developer.android.com/ndk)
 * CMake
 * LLDB
 
