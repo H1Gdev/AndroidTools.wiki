@@ -14,6 +14,10 @@
 	* [Android SDK location:]
 	* [Android NDK location:]
 
+## Libraries
+
+### [Android Jetpack](https://developer.android.com/jetpack)
+
 ## Tools
 
 ### [Apktool](https://ibotpeaches.github.io/Apktool/)
