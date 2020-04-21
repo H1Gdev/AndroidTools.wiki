@@ -4,8 +4,14 @@
 
 ## \<uses-feature\>
 
-* [Camera hardware features](https://developer.android.com/guide/topics/manifest/uses-feature-element#camera-hw-features)
-* [PackageManager.FEATURE_CAMERA](https://developer.android.com/reference/android/content/pm/PackageManager.html#FEATURE_CAMERA)
+- [Camera hardware features](https://developer.android.com/guide/topics/manifest/uses-feature-element#camera-hw-features)
+- [PackageManager.FEATURE_CAMERA](https://developer.android.com/reference/android/content/pm/PackageManager.html#FEATURE_CAMERA)
+
+## CameraX API
+
+[CameraX](https://developer.android.com/training/camerax)
+
+- Camera functions provided by [Android Jetpack](https://developer.android.com/jetpack).
 
 ## Camera2 API
 
@@ -43,8 +49,8 @@ android.hardware.camera2.CameraCaptureSession  |
 
 ### sample code
 
-* [android-Camera2Basic](https://github.com/googlesamples/android-Camera2Basic)
-* [android-Camera2Video](https://github.com/googlesamples/android-Camera2Video/)
+- [android-Camera2Basic](https://github.com/googlesamples/android-Camera2Basic)
+- [android-Camera2Video](https://github.com/googlesamples/android-Camera2Video/)
 
 ## Camera API
 
