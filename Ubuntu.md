@@ -1,8 +1,10 @@
 # [Ubuntu 16.04 LTS](https://releases.ubuntu.com/16.04/)
 
-## [GNU GRUB](https://www.gnu.org/software/grub/)
+## Boot
 
-### Boot with text mode
+boot loader is [GNU GRUB](https://www.gnu.org/software/grub/)
+
+### Text mode
 
 #### Temporarily
 
@@ -24,3 +26,7 @@
 	+GRUB_CMDLINE_LINUX_DEFAULT="systemd.unit=multi-user.target quiet nosplash"
 	```
 1. execute `sudo update-grub`
+
+## Graphic
+
+`nouveau`
