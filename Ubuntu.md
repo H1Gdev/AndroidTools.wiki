@@ -1,7 +1,9 @@
-# [GNU GRUB](https://www.gnu.org/software/grub/)
+# Ubuntu 16.04 LTS(https://releases.ubuntu.com/16.04/)
 
-## Boot with text mode
+## [GNU GRUB](https://www.gnu.org/software/grub/)
 
-### Temporarily
+### Boot with text mode
 
-### Permanently
+#### Temporarily
+
+#### Permanently
