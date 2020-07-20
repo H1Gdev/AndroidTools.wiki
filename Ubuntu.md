@@ -6,20 +6,17 @@
 
 #### Temporarily
 
+1. start GNU GRUB
+1. press `e` to edit
+1. change from `quiet splash` to `multi-user.target quiet nosplash`
+1. press `Ctrl`-`x` or `F11` to boot
+1. press `Alt`-`F1` to login
+
 #### Permanently
 
-1. `/etc/default/grub`
-
-```diff
---- grub	2020-07-20 19:42:39.387079210 +0900
-+++ grub	2020-07-20 19:42:49.211079248 +0900
-@@ -8,7 +8,7 @@
- GRUB_HIDDEN_TIMEOUT_QUIET=true
- GRUB_TIMEOUT=10
- GRUB_DISTRIBUTOR=`lsb_release -i -s 2> /dev/null || echo Debian`
--GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
-+GRUB_CMDLINE_LINUX_DEFAULT="systemd.unit=multi-user.target quiet nosplash"
- GRUB_CMDLINE_LINUX=""
- 
- # Uncomment to enable BadRAM filtering, modify to suit your needs
-```
+1. change `/etc/default/grub`
+	```diff
+	-GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+	+GRUB_CMDLINE_LINUX_DEFAULT="systemd.unit=multi-user.target quiet nosplash"
+	```
+1. execute `sudo update-grub`
