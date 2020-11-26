@@ -18,6 +18,10 @@
 
 ### [Android Jetpack](https://developer.android.com/jetpack)
 
+### 3rd party
+
+- [PermissionsDispatcher](https://github.com/permissions-dispatcher/PermissionsDispatcher)
+
 ## Tools
 
 ### [Apktool](https://ibotpeaches.github.io/Apktool/)
