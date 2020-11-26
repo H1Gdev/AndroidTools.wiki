@@ -4,27 +4,25 @@
 
 ### install
 
-* [NDK](https://developer.android.com/ndk)
-* CMake
-* LLDB
+- [NDK](https://developer.android.com/ndk)
+- CMake
+- LLDB
 
 ### setup
 
-* [Configure]>[Project Defaults]>[Project Structure]
-	* [Android SDK location:]
-	* [Android NDK location:]
+- [Configure]>[Project Defaults]>[Project Structure]
+  - [Android SDK location:]
+  - [Android NDK location:]
 
 ## Libraries
 
-### [Android Jetpack](https://developer.android.com/jetpack)
-
-### 3rd party
+- [Android Jetpack](https://developer.android.com/jetpack)
 
 - [PermissionsDispatcher](https://github.com/permissions-dispatcher/PermissionsDispatcher)
 
 ## Tools
 
-### [Apktool](https://ibotpeaches.github.io/Apktool/)
+- [Apktool](https://ibotpeaches.github.io/Apktool/)
 
 ## Android devices
 
