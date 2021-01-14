@@ -35,3 +35,20 @@ adb remount
 ```
 
 # Android Framework
+
+## [Android API](https://developer.android.com/reference)
+
+### [Bitmap](https://developer.android.com/reference/android/graphics/Bitmap)
+
+- ARGB
+  - getPixel
+  - getPixels
+  - setPixel
+  - setPixels
+
+- ABGR
+  - copyPixelsFromBuffer
+  - copyPixelsToBuffer
+
+## [Android NDK API](https://developer.android.com/ndk/reference)
+
