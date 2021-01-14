@@ -54,5 +54,4 @@ adb remount
 
 ### API Level
 
-_<ANDROID_NDK>_/_<ANDROID_NDK_VERSION>_/platforms/android-
-_<API Level>_
+_<ANDROID_NDK>_/_<ANDROID_NDK_VERSION>_/platforms/android-__\<API Level\>__
