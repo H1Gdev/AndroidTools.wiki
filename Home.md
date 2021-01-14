@@ -52,3 +52,7 @@ adb remount
 
 ## [Android NDK API](https://developer.android.com/ndk/reference)
 
+### API Level
+
+_<ANDROID_NDK>_/_<ANDROID_NDK_VERSION>_/platforms/android-
+_<API Level>_
