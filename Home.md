@@ -55,3 +55,9 @@ adb remount
 ### API Level
 
 _<ANDROID_NDK>_/_<ANDROID_NDK_VERSION>_/platforms/android-__\<API Level\>__
+
+```cpp
+#if __ANDROID_API__ >= 29
+    // API Level 29 and later.
+#endif
+```
